@@ -43,7 +43,7 @@
       "prices.extra.label": "Pentru fiecare persoană suplimentară",
       "prices.extra.value": "+50 MDL",
       "prices.billiards.label": "Biliard",
-      "prices.billiards.value": "50 MDL / oră",
+      "prices.billiards.value": "100 MDL / oră",
       "prices.note": "Prețurile sunt cele publicate în anunț. Pentru disponibilitate și rezervare, contactează-ne prin anunț.",
       "location.kicker": "Chișinău · sectorul Rîșcani",
       "location.title": "Aproape de tine",
@@ -91,7 +91,7 @@
       "booking.rate": "Tarif de bază",
       "booking.perHour": "400 MDL / oră · până la 6 persoane",
       "booking.included": "Inclus: saună, bazin, căldare de contrast, cameră de odihnă și Wi‑Fi.",
-      "booking.extra": "+50 MDL pentru fiecare persoană suplimentară · Biliard: 50 MDL / oră",
+      "booking.extra": "+50 MDL pentru fiecare persoană suplimentară · Biliard: 100 MDL / oră",
       "booking.call": "Deschide anunțul pentru rezervare",
       "booking.phoneNote": "Rezervări prin anunțul 999.md",
       "location.hint": "Bulevardul Moscova 1/3, centrul cartierului Rîșcani, lângă McDonald’s.",
@@ -118,7 +118,7 @@
       ,"amenities.lounge": "Cameră de odihnă"
       ,"amenities.loungeCopy": "Relaxează-te, stai la povești și bucură-te de Wi‑Fi."
       ,"amenities.billiards": "Biliard"
-      ,"amenities.billiardsCopy": "Completează seara cu o partidă — 50 MDL/oră."
+      ,"amenities.billiardsCopy": "Completează seara cu o partidă — 100 MDL/oră."
       ,"amenities.occasions": "Ocazii speciale"
       ,"amenities.occasionsCopy": "Zile de naștere, seri cu prietenii și întâlniri de echipă."
       ,"gallery.kicker": "Vezi. Simte. Rezervă."
@@ -134,7 +134,7 @@
       ,"booking.rate": "Tarif de bază"
       ,"booking.perHour": "/ oră · până la 6 persoane"
       ,"booking.included": "Saună, bazin, căldare de contrast, cameră de odihnă și Wi‑Fi."
-      ,"booking.extra": "Fiecare persoană în plus · biliard 50 MDL/oră"
+      ,"booking.extra": "Fiecare persoană în plus · biliard 100 MDL/oră"
       ,"booking.call": "Deschide anunțul pentru rezervare"
       ,"booking.phoneNote": "Contactează-ne prin anunțul 999.md."
       ,"location.kicker": "Ușor de găsit"
@@ -147,13 +147,13 @@
       ,"feature.pool": "Bazin contrastant"
       ,"feature.bucket": "Căldare de contrast"
       ,"feature.lounge": "Cameră de odihnă și Wi‑Fi"
-      ,"feature.billiards": "Biliard · 50 MDL/oră"
+      ,"feature.billiards": "Biliard · 100 MDL/oră"
       ,"pricing.title": "Prețuri clare, fără surprize"
       ,"pricing.base": "400 MDL / oră"
       ,"pricing.baseLabel": "Până la 6 persoane"
       ,"pricing.extra": "+50 MDL / persoană"
       ,"pricing.extraLabel": "Pentru fiecare persoană suplimentară"
-      ,"pricing.billiards": "50 MDL / oră"
+      ,"pricing.billiards": "100 MDL / oră"
       ,"pricing.billiardsLabel": "Biliard"
       ,"phone.label": "Rezervează la telefon"
     },
@@ -195,7 +195,7 @@
       "prices.extra.label": "За каждого дополнительного гостя",
       "prices.extra.value": "+50 MDL",
       "prices.billiards.label": "Бильярд",
-      "prices.billiards.value": "50 MDL / час",
+      "prices.billiards.value": "100 MDL / час",
       "prices.note": "Указаны цены из объявления. Наличие свободного времени и бронирование уточняйте через объявление.",
       "location.kicker": "Кишинёв · район Рышкановка",
       "location.title": "Удобное расположение",
@@ -243,7 +243,7 @@
       "booking.rate": "Базовый тариф",
       "booking.perHour": "400 MDL / час · до 6 человек",
       "booking.included": "Включено: сауна, бассейн, контрастное ведро, комната отдыха и Wi‑Fi.",
-      "booking.extra": "+50 MDL за каждого дополнительного гостя · Бильярд: 50 MDL / час",
+      "booking.extra": "+50 MDL за каждого дополнительного гостя · Бильярд: 100 MDL / час",
       "booking.call": "Открыть объявление для бронирования",
       "booking.phoneNote": "Бронирование через объявление на 999.md",
       "location.hint": "Московский проспект, 1/3, центр Рышкановки, рядом с McDonald’s.",
@@ -270,7 +270,7 @@
       ,"amenities.lounge": "Комната отдыха"
       ,"amenities.loungeCopy": "Отдыхайте, общайтесь и пользуйтесь Wi‑Fi."
       ,"amenities.billiards": "Бильярд"
-      ,"amenities.billiardsCopy": "Добавьте партию в бильярд — 50 MDL/час."
+      ,"amenities.billiardsCopy": "Добавьте партию в бильярд — 100 MDL/час."
       ,"amenities.occasions": "Особые поводы"
       ,"amenities.occasionsCopy": "Дни рождения, встречи с друзьями и корпоративы."
       ,"gallery.kicker": "Посмотрите. Почувствуйте. Забронируйте."
@@ -286,7 +286,7 @@
       ,"booking.rate": "Базовый тариф"
       ,"booking.perHour": "/ час · до 6 человек"
       ,"booking.included": "Сауна, бассейн, контрастное ведро, комната отдыха и Wi‑Fi."
-      ,"booking.extra": "Каждый дополнительный гость · бильярд 50 MDL/час"
+      ,"booking.extra": "Каждый дополнительный гость · бильярд 100 MDL/час"
       ,"booking.call": "Открыть объявление для бронирования"
       ,"booking.phoneNote": "Свяжитесь с нами через объявление на 999.md."
       ,"location.kicker": "Нас легко найти"
@@ -299,13 +299,13 @@
       ,"feature.pool": "Бассейн для контраста"
       ,"feature.bucket": "Контрастное ведро"
       ,"feature.lounge": "Комната отдыха и Wi‑Fi"
-      ,"feature.billiards": "Бильярд · 50 MDL/час"
+      ,"feature.billiards": "Бильярд · 100 MDL/час"
       ,"pricing.title": "Понятные цены без сюрпризов"
       ,"pricing.base": "400 MDL / час"
       ,"pricing.baseLabel": "До 6 человек"
       ,"pricing.extra": "+50 MDL / гость"
       ,"pricing.extraLabel": "За каждого дополнительного гостя"
-      ,"pricing.billiards": "50 MDL / час"
+      ,"pricing.billiards": "100 MDL / час"
       ,"pricing.billiardsLabel": "Бильярд"
       ,"phone.label": "Закажите по телефону"
     },
@@ -347,7 +347,7 @@
       "prices.extra.label": "Each additional guest",
       "prices.extra.value": "+50 MDL",
       "prices.billiards.label": "Billiards",
-      "prices.billiards.value": "50 MDL / hour",
+      "prices.billiards.value": "100 MDL / hour",
       "prices.note": "Prices are as listed in the advertisement. Check availability and make a booking through the listing.",
       "location.kicker": "Chișinău",
       "location.title": "Easy to find",
@@ -395,7 +395,7 @@
       "booking.rate": "Base rate",
       "booking.perHour": "400 MDL / hour · up to 6 people",
       "booking.included": "Included: sauna, pool, contrast bucket, lounge and Wi‑Fi.",
-      "booking.extra": "+50 MDL for each additional guest · Billiards: 50 MDL / hour",
+      "booking.extra": "+50 MDL for each additional guest · Billiards: 100 MDL / hour",
       "booking.call": "Open the listing to book",
       "booking.phoneNote": "Bookings through our 999.md listing",
       "location.hint": "1/3 Moscova Boulevard, near McDonald’s.",
@@ -422,7 +422,7 @@
       ,"amenities.lounge": "Rest lounge"
       ,"amenities.loungeCopy": "Unwind, catch up and enjoy Wi‑Fi."
       ,"amenities.billiards": "Billiards"
-      ,"amenities.billiardsCopy": "Add a game to your evening — 50 MDL/hour."
+      ,"amenities.billiardsCopy": "Add a game to your evening — 100 MDL/hour."
       ,"amenities.occasions": "Special occasions"
       ,"amenities.occasionsCopy": "Birthdays, evenings with friends and team gatherings."
       ,"gallery.kicker": "See it. Feel it. Book it."
@@ -438,7 +438,7 @@
       ,"booking.rate": "Base rate"
       ,"booking.perHour": "/ hour · up to 6 guests"
       ,"booking.included": "Sauna, pool, contrast bucket, lounge and Wi‑Fi."
-      ,"booking.extra": "Each extra guest · billiards 50 MDL/hour"
+      ,"booking.extra": "Each extra guest · billiards 100 MDL/hour"
       ,"booking.call": "Open the listing to book"
       ,"booking.phoneNote": "Contact us through the 999.md listing."
       ,"location.kicker": "Easy to find"
@@ -451,13 +451,13 @@
       ,"feature.pool": "Cool-down pool"
       ,"feature.bucket": "Contrast bucket"
       ,"feature.lounge": "Rest lounge and Wi‑Fi"
-      ,"feature.billiards": "Billiards · 50 MDL/hour"
+      ,"feature.billiards": "Billiards · 100 MDL/hour"
       ,"pricing.title": "Clear prices, no surprises"
       ,"pricing.base": "400 MDL / hour"
       ,"pricing.baseLabel": "Up to 6 guests"
       ,"pricing.extra": "+50 MDL / guest"
       ,"pricing.extraLabel": "For each additional guest"
-      ,"pricing.billiards": "50 MDL / hour"
+      ,"pricing.billiards": "100 MDL / hour"
       ,"pricing.billiardsLabel": "Billiards"
       ,"phone.label": "Book on the phone"
     }
