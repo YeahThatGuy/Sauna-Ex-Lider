@@ -61,3 +61,13 @@ nav a{font-size:16px}
 .hero .eyebrow{color:#285e4f}
 @media(max-width:600px){.hero-copy{padding:23px 20px;border-radius:20px}.hero h1{font-size:clamp(48px,13vw,68px);line-height:1.06}.hero .lead{font-size:17px;line-height:1.6}}
 @media(forced-colors:active){.button,.language-switch button[aria-pressed=true]{border:2px solid ButtonText}}
+.hero-copy{min-width:0;overflow-wrap:anywhere}
+.phone-callout{display:flex;flex-direction:column;gap:3px;width:max-content;max-width:100%;margin-top:17px;padding:12px 16px;border:2px solid var(--orange);border-radius:14px;background:#fff;color:var(--ink)}
+.phone-callout .phone-label{font-size:14px;font-weight:700}
+.phone-callout strong{font:800 clamp(24px,3vw,34px)/1.2 var(--display);letter-spacing:.02em;white-space:nowrap}
+.phone-callout:hover{background:var(--lime)}
+.hero-copy .eyebrow,.hero-copy .lead{max-width:100%;overflow-wrap:anywhere;word-break:normal}
+.hero-copy h1{max-width:100%;font-size:clamp(42px,5vw,68px);letter-spacing:-.045em;overflow-wrap:normal;word-break:normal;hyphens:none}
+html[lang="ru"] .hero-copy h1{font-size:clamp(40px,4.8vw,62px);letter-spacing:-.035em}
+html[lang="ru"] .hero-copy .lead{font-size:17px;line-height:1.6}
+@media(max-width:600px){.hero-copy h1{font-size:clamp(36px,9vw,52px);letter-spacing:-.04em;line-height:1.1}html[lang="ru"] .hero-copy h1{font-size:clamp(34px,8.5vw,48px)}html[lang="ru"] .hero-copy .lead{font-size:16px}}

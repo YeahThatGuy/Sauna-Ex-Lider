@@ -155,6 +155,7 @@
       ,"pricing.extraLabel": "Pentru fiecare persoană suplimentară"
       ,"pricing.billiards": "50 MDL / oră"
       ,"pricing.billiardsLabel": "Biliard"
+      ,"phone.label": "Rezervează la telefon"
     },
     ru: {
       "brand.name": "Sauna Ex-Lider",
@@ -306,6 +307,7 @@
       ,"pricing.extraLabel": "За каждого дополнительного гостя"
       ,"pricing.billiards": "50 MDL / час"
       ,"pricing.billiardsLabel": "Бильярд"
+      ,"phone.label": "Закажите по телефону"
     },
     en: {
       "brand.name": "Sauna Ex-Lider",
@@ -457,6 +459,7 @@
       ,"pricing.extraLabel": "For each additional guest"
       ,"pricing.billiards": "50 MDL / hour"
       ,"pricing.billiardsLabel": "Billiards"
+      ,"phone.label": "Book on the phone"
     }
   };
 
