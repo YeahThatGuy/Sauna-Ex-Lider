@@ -1,6 +1,24 @@
 /* Small progressive enhancements for the static brochure site. */
 (function () {
   function setupGallery() {
+    const reviewTrack = document.querySelector(".review-grid");
+    if (reviewTrack) {
+      const reviewStep = () => reviewTrack.querySelector(".review-card")?.getBoundingClientRect().width + 16 || reviewTrack.clientWidth;
+      document.querySelector(".review-prev")?.addEventListener("click", () => reviewTrack.scrollBy({ left: -reviewStep(), behavior: "smooth" }));
+      document.querySelector(".review-next")?.addEventListener("click", () => reviewTrack.scrollBy({ left: reviewStep(), behavior: "smooth" }));
+      let dragStart = 0;
+      let scrollStart = 0;
+      reviewTrack.addEventListener("pointerdown", (event) => {
+        if (event.pointerType !== "mouse") return;
+        dragStart = event.clientX;
+        scrollStart = reviewTrack.scrollLeft;
+        reviewTrack.classList.add("is-dragging");
+      });
+      reviewTrack.addEventListener("pointermove", (event) => {
+        if (event.buttons === 1 && event.pointerType === "mouse") reviewTrack.scrollLeft = scrollStart - (event.clientX - dragStart);
+      });
+      ["pointerup", "pointercancel", "pointerleave"].forEach((name) => reviewTrack.addEventListener(name, () => reviewTrack.classList.remove("is-dragging")));
+    }
     const photos = [...document.querySelectorAll(".hero-collage img, .gallery-grid img")];
     if (!photos.length) return;
 

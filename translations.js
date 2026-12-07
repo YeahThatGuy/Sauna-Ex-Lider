@@ -155,6 +155,12 @@
       ,"pricing.extraLabel": "Pentru fiecare persoană suplimentară"
       ,"pricing.billiards": "100 MDL / oră"
       ,"pricing.billiardsLabel": "Biliard"
+      ,"reviews.kicker": "PĂRERILE OAMENILOR"
+      ,"reviews.source": "Recenzii publicate pe Google"
+      ,"reviews.title": "O seară bine petrecută."
+      ,"location.eyebrow": "03 / CHIȘINĂU · RÎȘCANI"
+      ,"section.features": "01 / EX-LIDER"
+      ,"section.pricing": "02 / TARIFE"
       ,"phone.label": "Rezervează la telefon"
     },
     ru: {
@@ -307,6 +313,12 @@
       ,"pricing.extraLabel": "За каждого дополнительного гостя"
       ,"pricing.billiards": "100 MDL / час"
       ,"pricing.billiardsLabel": "Бильярд"
+      ,"reviews.kicker": "ОТЗЫВЫ ГОСТЕЙ"
+      ,"reviews.source": "Отзывы опубликованы в Google"
+      ,"reviews.title": "Вечер, проведённый с удовольствием."
+      ,"location.eyebrow": "03 / КИШИНЁВ · РЫШКАНОВКА"
+      ,"section.features": "01 / EX-LIDER"
+      ,"section.pricing": "02 / ТАРИФЫ"
       ,"phone.label": "Закажите по телефону"
     },
     en: {
@@ -459,6 +471,12 @@
       ,"pricing.extraLabel": "For each additional guest"
       ,"pricing.billiards": "100 MDL / hour"
       ,"pricing.billiardsLabel": "Billiards"
+      ,"reviews.kicker": "GUEST REVIEWS"
+      ,"reviews.source": "Reviews posted on Google"
+      ,"reviews.title": "A great evening, well spent."
+      ,"location.eyebrow": "03 / CHIȘINĂU"
+      ,"section.features": "01 / EX-LIDER"
+      ,"section.pricing": "02 / PRICES"
       ,"phone.label": "Book on the phone"
     }
   };
