@@ -1,7 +1,7 @@
 /* Small progressive enhancements for the static brochure site. */
 (function () {
   function setupGallery() {
-    const photos = [...document.querySelectorAll(".photo img")];
+    const photos = [...document.querySelectorAll(".hero-collage img, .gallery-grid img")];
     if (!photos.length) return;
 
     const dialog = document.createElement("dialog");
@@ -20,11 +20,19 @@
       count.textContent = `${active + 1} / ${photos.length}`;
     }
     photos.forEach((photo, index) => {
-      const button = photo.closest("button");
-      if (!button) return;
-      button.addEventListener("click", () => {
+      photo.tabIndex = 0;
+      photo.setAttribute("role", "button");
+      photo.setAttribute("aria-label", `${photo.alt}. Open full-size photo`);
+      photo.addEventListener("click", () => {
         show(index);
         dialog.showModal();
+      });
+      photo.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          show(index);
+          dialog.showModal();
+        }
       });
     });
     dialog.querySelector(".photo-viewer-close").addEventListener("click", () => dialog.close());

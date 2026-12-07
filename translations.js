@@ -14,7 +14,7 @@
       "hero.eyebrow": "Saună finlandeză · Chișinău, sectorul Rîșcani",
       "hero.title": "Răgazul tău cald,<br>în inima Chișinăului.",
       "hero.description": "Bucură-te de saună finlandeză, bazin cu apă rece și o cameră de odihnă primitoare. Un loc potrivit pentru seri relaxante și întâlniri frumoase cu cei dragi.",
-      "hero.cta": "Rezervă sauna",
+      "hero.cta": "Rezervează sauna",
       "hero.secondary": "Vezi facilitățile",
       "hero.note": "Lângă McDonald’s · Bulevardul Moscova 1/3",
       "experience.kicker": "Timp pentru tine",
@@ -56,7 +56,7 @@
       "footer.source": "Detalii și rezervări prin anunțul 999.md",
       "nav.facilities": "Facilități",
       "nav.gallery": "Galerie",
-      "nav.book": "Rezervă",
+      "nav.book": "Rezervează",
       "hero.copy": "Bucură-te de saună finlandeză, bazin cu apă rece și o cameră de odihnă primitoare. Un loc potrivit pentru seri relaxante și întâlniri frumoase cu cei dragi.",
       "hero.scroll": "Descoperă sauna",
       "intro.kicker": "Timp pentru tine",
@@ -99,7 +99,7 @@
       "meta.title": "Sauna Ex-Lider — saună finlandeză în Chișinău, sectorul Rîșcani",
       "meta.description": "Saună finlandeză în Chișinău, sectorul Rîșcani: bazin, căldare de contrast, cameră de odihnă, Wi‑Fi și biliard. 400 MDL/oră pentru până la 6 persoane."
       ,"nav.experience": "Experiență"
-      ,"nav.book": "Rezervă"
+      ,"nav.book": "Rezervează"
       ,"hero.title": "Ritmul încetinește. Starea se schimbă."
       ,"hero.copy": "Saună finlandeză, bazin răcoritor și timp bun cu oamenii tăi, în Chișinău, sectorul Rîșcani."
       ,"hero.secondary": "Vezi galeria"
@@ -162,10 +162,10 @@
       "nav.amenities": "Удобства",
       "nav.prices": "Цены",
       "nav.location": "Адрес",
-      "hero.eyebrow": "Финская сауна · Кишинёв, сектор Рышкановка",
+      "hero.eyebrow": "Финская сауна · Кишинёв, район Рышкановка",
       "hero.title": "Тёплая пауза<br>в сердце Кишинёва.",
       "hero.description": "Финская сауна, бассейн с холодной водой и уютная комната отдыха — всё для спокойного вечера и приятной встречи с близкими.",
-      "hero.cta": "Забронировать сауну",
+      "hero.cta": "Заказать сауну",
       "hero.secondary": "Удобства",
       "hero.note": "Рядом с McDonald’s · Московский проспект, 1/3",
       "experience.kicker": "Время для себя",
@@ -196,7 +196,7 @@
       "prices.billiards.label": "Бильярд",
       "prices.billiards.value": "50 MDL / час",
       "prices.note": "Указаны цены из объявления. Наличие свободного времени и бронирование уточняйте через объявление.",
-      "location.kicker": "Кишинёв · сектор Рышкановка",
+      "location.kicker": "Кишинёв · район Рышкановка",
       "location.title": "Удобное расположение",
       "location.address": "Московский проспект, 1/3, Кишинёв",
       "location.nearby": "В центре Рышкановки, рядом с McDonald’s.",
@@ -207,7 +207,7 @@
       "footer.source": "Информация и бронирование через объявление на 999.md",
       "nav.facilities": "Удобства",
       "nav.gallery": "Галерея",
-      "nav.book": "Бронь",
+      "nav.book": "Заказать",
       "hero.copy": "Финская сауна, бассейн с холодной водой и уютная комната отдыха — всё для спокойного вечера и приятной встречи с близкими.",
       "hero.scroll": "Откройте для себя сауну",
       "intro.kicker": "Время для себя",
@@ -250,9 +250,9 @@
       "meta.title": "Sauna Ex-Lider — финская сауна на Рышкановке, Кишинёв",
       "meta.description": "Финская сауна на Рышкановке в Кишинёве: бассейн, обливное ведро, комната отдыха, Wi‑Fi и бильярд. 400 MDL/час до 6 человек."
       ,"nav.experience": "Отдых"
-      ,"nav.book": "Бронь"
+      ,"nav.book": "Заказать"
       ,"hero.title": "Замедлитесь. Почувствуйте тепло."
-      ,"hero.copy": "Финская сауна, прохладный бассейн и приятное время с близкими — в Кишинёве, сектор Рышкановка."
+      ,"hero.copy": "Финская сауна, прохладный бассейн и приятное время с близкими — в Кишинёве, район Рышкановка."
       ,"hero.secondary": "Фотогалерея"
       ,"hero.scroll": "Листайте вниз"
       ,"intro.title": "Тепло и отличная компания."
@@ -313,7 +313,7 @@
       "nav.amenities": "Amenities",
       "nav.prices": "Prices",
       "nav.location": "Location",
-      "hero.eyebrow": "Finnish sauna · Chișinău, Rîșcani district",
+      "hero.eyebrow": "Finnish sauna · Chișinău",
       "hero.title": "A warm pause<br>in the heart of Chișinău.",
       "hero.description": "Enjoy a Finnish sauna, a cool-water pool and a welcoming lounge. A lovely setting for a relaxing evening or time together with friends and family.",
       "hero.cta": "Book the sauna",
@@ -347,7 +347,7 @@
       "prices.billiards.label": "Billiards",
       "prices.billiards.value": "50 MDL / hour",
       "prices.note": "Prices are as listed in the advertisement. Check availability and make a booking through the listing.",
-      "location.kicker": "Chișinău · Rîșcani district",
+      "location.kicker": "Chișinău",
       "location.title": "Easy to find",
       "location.address": "1/3 Moscova Boulevard, Chișinău",
       "location.nearby": "In central Rîșcani, near McDonald’s.",
@@ -396,14 +396,14 @@
       "booking.extra": "+50 MDL for each additional guest · Billiards: 50 MDL / hour",
       "booking.call": "Open the listing to book",
       "booking.phoneNote": "Bookings through our 999.md listing",
-      "location.hint": "1/3 Moscova Boulevard, central Rîșcani, near McDonald’s.",
+      "location.hint": "1/3 Moscova Boulevard, near McDonald’s.",
       "footer.note": "Warmth, relaxation and good times together.",
-      "meta.title": "Sauna Ex-Lider — Finnish sauna in Chișinău, Rîșcani district",
-      "meta.description": "Finnish sauna in Chișinău, Rîșcani district, with a pool, contrast bucket, lounge, Wi‑Fi and billiards. 400 MDL/hour for up to 6 people."
+      "meta.title": "Sauna Ex-Lider — Finnish sauna in Chișinău",
+      "meta.description": "Finnish sauna in Chișinău with a pool, contrast bucket, lounge, Wi‑Fi and billiards. 400 MDL/hour for up to 6 people."
       ,"nav.experience": "Experience"
       ,"nav.book": "Book"
       ,"hero.title": "Slow down. Feel the warmth."
-      ,"hero.copy": "Finnish sauna, a refreshing pool and good times together in Chișinău, in the Rîșcani district."
+      ,"hero.copy": "Finnish sauna, a refreshing pool and good times together in Chișinău."
       ,"hero.secondary": "View the gallery"
       ,"hero.scroll": "Scroll to explore"
       ,"intro.title": "Good warmth. Even better company."
